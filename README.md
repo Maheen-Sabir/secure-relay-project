@@ -39,3 +39,20 @@ Add `--no-tls` to all three to compare plain `ws://` traffic in Wireshark.
 <!-- Fill in after testing -->
 - Typical ping RTT through the relay:
 - Audit log example:
+- # with correct id and correct token :
+- <img width="773" height="590" alt="image" src="https://github.com/user-attachments/assets/d681dcfd-cc57-40cf-a569-0e21fc0e997f" />
+- <img width="1382" height="670" alt="image" src="https://github.com/user-attachments/assets/3264c2fa-ad11-462e-835a-56f6b1b88797" />
+- <img width="687" height="547" alt="image" src="https://github.com/user-attachments/assets/35094e0f-ea0c-4773-be6f-e2847e2ab7d5" />
+-  # with wrong token
+-  <img width="1472" height="500" alt="image" src="https://github.com/user-attachments/assets/0eb15336-b52e-4963-b700-b0eb8a737c87" />
+-  <img width="857" height="105" alt="image" src="https://github.com/user-attachments/assets/70969940-a249-426b-ab17-dc4a77a89ab9" />
+-  <img width="745" height="437" alt="image" src="https://github.com/user-attachments/assets/0ac8bd1b-108b-4094-b505-8febe08ed817" />
+-  # with no token , no Id
+-  <img width="1425" height="332" alt="image" src="https://github.com/user-attachments/assets/236ce9a8-ebd4-40c8-99d6-fa226ef71167" />
+-  <img width="730" height="267" alt="image" src="https://github.com/user-attachments/assets/52b451b6-7a42-4d52-b306-b9e6db7abc33" />
+-  <img width="997" height="148" alt="image" src="https://github.com/user-attachments/assets/df9f04ed-8b9b-4acf-b481-90b6fc2ddae1" />
+
+
+
+
+
