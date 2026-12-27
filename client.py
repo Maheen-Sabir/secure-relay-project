@@ -1,4 +1,3 @@
-"""
 Project 3 - Technician client
 
 Connects to the relay, asks for device dev-01, shows its readings,
@@ -56,11 +55,12 @@ async def send_loop(ws):
 
 async def main():
     use_tls = "--no-tls" not in sys.argv
-    token = sys.argv[sys.argv.index("--token") + 1] if "--token" in sys.argv else TOKEN
+    token = None if "--no-token" in sys.argv else sys.argv[sys.argv.index("--token") + 1] if "--token" in sys.argv else TOKEN
+    client_id = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else CLIENT_ID
     ssl_context = ssl.create_default_context(cafile="cert.pem") if use_tls else None
     url = f"{'wss' if use_tls else 'ws'}://{RELAY}"
     async with websockets.connect(url, ssl=ssl_context) as ws:
-        await ws.send(json.dumps({"role": "client", "id": CLIENT_ID, "token": token, "target": TARGET}))
+        await ws.send(json.dumps({"role": "client", "id": client_id, "token": token, "target": TARGET}))
         receiver = asyncio.create_task(receive_loop(ws))
         try:
             await send_loop(ws)
