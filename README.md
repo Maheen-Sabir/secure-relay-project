@@ -1,4 +1,4 @@
-# Project 3 – Mini Secure Relay for Remote Device Access (WSS)
+#  Mini Secure Relay for Remote Device Access (WSS) Project 
 <img width="528" height="516" alt="image" src="https://github.com/user-attachments/assets/3b802ddb-fa3e-40a5-ae57-1f90a602fe75" />
 
 A vendor-neutral WebSocket / Secure WebSocket (WSS) relay, simulated medical device (`dev-01`), and technician CLI client (`tech-ali`) built in Python with the `websockets` library. Both endpoints connect **outward** to the relay on `localhost:9000` (modeling a device behind a hospital firewall/NAT), with token authentication, session pairing, bidirectional forwarding, RTT ping tracking, and metadata-only JSONL audit logging.
