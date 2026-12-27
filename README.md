@@ -39,6 +39,7 @@ Add `--no-tls` to all three to compare plain `ws://` traffic in Wireshark.
 <!-- Fill in after testing -->
 - Typical ping RTT through the relay:
 - Audit log example:
+ # with tls certificate:
 - # with correct id and correct token :
 - <img width="773" height="590" alt="image" src="https://github.com/user-attachments/assets/d681dcfd-cc57-40cf-a569-0e21fc0e997f" />
 - <img width="1382" height="670" alt="image" src="https://github.com/user-attachments/assets/3264c2fa-ad11-462e-835a-56f6b1b88797" />
@@ -51,6 +52,16 @@ Add `--no-tls` to all three to compare plain `ws://` traffic in Wireshark.
 -  <img width="1425" height="332" alt="image" src="https://github.com/user-attachments/assets/236ce9a8-ebd4-40c8-99d6-fa226ef71167" />
 -  <img width="730" height="267" alt="image" src="https://github.com/user-attachments/assets/52b451b6-7a42-4d52-b306-b9e6db7abc33" />
 -  <img width="997" height="148" alt="image" src="https://github.com/user-attachments/assets/df9f04ed-8b9b-4acf-b481-90b6fc2ddae1" />
+wireshark tracking:
+ <img width="1602" height="693" alt="image" src="https://github.com/user-attachments/assets/5900549c-eed6-4367-9200-558b28d98c50" />
+
+# without tls certificate:
+ <img width="1488" height="462" alt="image" src="https://github.com/user-attachments/assets/9ed67c8b-ed01-4d75-b5e9-563531255782" />
+ <img width="762" height="235" alt="image" src="https://github.com/user-attachments/assets/fc415402-2584-4871-bfef-de97cbe4bba9" />
+ <img width="843" height="202" alt="image" src="https://github.com/user-attachments/assets/ae25ae15-0c3d-40b4-a393-d6fb291dbb44" />
+ wireshark tracking:
+  <img width="1526" height="672" alt="image" src="https://github.com/user-attachments/assets/f9d828a8-e79f-49c2-8c90-9ee93181a769" />
+
 
 
 
