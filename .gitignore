@@ -1,0 +1,3 @@
+*.pem
+audit.log
+__pycache__/
