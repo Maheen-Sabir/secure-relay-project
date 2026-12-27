@@ -66,7 +66,7 @@ async def handler(ws):
 
     # 2. Authentication
     table = DEVICE_TOKENS if role == "device" else CLIENT_TOKENS if role == "client" else {}
-    if table.get(ident) != token:
+    if ident not in table or table[ident] != token:
         audit("auth_failed", role=role, id=ident, ip=ip)
         await ws.close(code=4001, reason="authentication failed")
         return
